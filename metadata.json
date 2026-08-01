@@ -1,0 +1,6 @@
+{
+  "name": "عبداللطيف AI",
+  "description": "مساعد ذكي فاخر مستوحى من Gemini باسم عبداللطيف AI يدعم المحادثات، تحليل الصور، توليد النصوص والكود، والبحث المتقدم.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
